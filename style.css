@@ -1,0 +1,133 @@
+header{
+    background-image: url(/img/1cae3cba-fe62-4c93-99b2-745e7e173861.png);
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+    width: 101%;
+    margin-top: -20px;
+    margin-left: -6px;
+    text-align: center;
+}
+.mainTxt{
+    color: rgb(4, 4, 179);
+    font-size: 40px;
+    padding-top: 90px;
+    font-weight: 500px;
+}
+.underMain{
+    color: rgb(4, 4, 179);
+    font-size: 20px;
+    font-weight: 500px;
+}
+.lorem1{
+    color: rgb(4, 4, 179);
+    font-size: 20px;
+    font-weight: 500px;
+}
+.price{
+    color: rgb(4, 4, 179);
+    font-size: 20px;
+    font-weight: normal;
+}
+.price span{
+    color: rgb(4, 4, 110);
+    font-size: 20px;
+    font-weight: bold;
+}
+.orderBtn{
+    background-color: rgb(28, 161, 214);
+    color: white;
+    width: 100px;
+    padding: 10px;
+    border-radius: 30px;
+    margin-left: 620px;
+    margin-top: 30px;
+}
+.orderBtn:hover{
+    cursor: pointer;
+    transform: scale(0.95);
+}
+.mainSect{
+    text-align: center;
+}
+.cards{
+    display: flex;
+}
+.single{ 
+    color: blue;
+    width: 279px;
+    height: 265px;
+    margin: 20px;
+    border-radius: 20px;
+    border: 1px solid gray;
+}
+.single img{
+    border-radius: 20px;
+}
+.single div{
+    background-color: blue;
+    color: white;
+    border-radius: 20px;
+    padding: 10px;
+    width: 100px;
+    margin: 10px auto;
+}
+.single div:hover{
+    cursor: pointer;
+    transform: scale(0.95);
+}
+.couple{ 
+    color: blue;
+    width: 279px;
+    height: 265px;
+    margin: 20px;
+    border-radius: 20px;
+    border: 1px solid gray;
+}
+.couple img{
+    border-radius: 20px;
+}
+.couple div{
+    background-color: blue;
+    color: white;
+    border-radius: 20px;
+    padding: 10px;
+    width: 100px;
+    margin: 10px auto;
+}
+.couple div:hover{
+    cursor: pointer;
+    transform: scale(0.95);
+}
+.seniors{ 
+    color: blue;
+    width: 279px;
+    height: 265px;
+    margin: 20px;
+    border-radius: 20px;
+    border: 1px solid gray;
+}
+.seniors img{
+    border-radius: 20px;
+    width: 100%;
+}
+.seniors div{
+    background-color: blue;
+    color: white;
+    border-radius: 20px;
+    padding: 10px;
+    width: 100px;
+    margin: 10px auto;
+}
+.seniors div:hover{
+    cursor: pointer;
+    transform: scale(0.95);
+}
+.mainTxt2{
+    color: rgb(4, 4, 179);
+    font-size: 40px;
+    text-align: center;
+}
+.lorem2{
+    color: rgb(4, 4, 179);
+}
